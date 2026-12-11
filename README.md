@@ -4,6 +4,9 @@ An AI-powered LinkedIn content generation application built using LangGraph, Goo
 
 The application uses a stateful workflow to research topics, generate LinkedIn drafts, review and improve content, run parallel safety-risk checks, and request human approval before finalizing a post.
 
+**[Live Demo](https://lnkd.in/gvXfHWec)**  
+**[GitHub Repository](https://github.com/AnujMishra-coder/-Agentic-LinkedIn-Content-Studio)**
+
 ## Features
 
 - **Live Web Research:** Integrates Tavily Search to retrieve relevant web information when current context is useful.
